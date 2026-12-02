@@ -17,20 +17,22 @@ vector<int> solution(vector<int> prices) {
     vector<int> answer(n,0);
     stack<int> st;
     
-    for (int i = 0; i < n; i++) {
-    while (!st.empty() && prices[st.top()] > prices[i]) {
+    for (int i = 0; i < n; i++) 
+    {
+        while (!st.empty() && prices[st.top()] > prices[i]) {
+            int j = st.top();
+            st.pop();
+            answer[j] = i - j;
+        }
+        st.push(i);
+    }
+
+    while (!st.empty()) 
+    {
         int j = st.top();
         st.pop();
-        answer[j] = i - j;
+        answer[j] = n - 1 - j;
     }
-    st.push(i);
-}
-
-while (!st.empty()) {
-    int j = st.top();
-    st.pop();
-    answer[j] = n - 1 - j;
-}
     
     
     return answer;
