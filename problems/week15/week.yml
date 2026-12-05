@@ -1,0 +1,73 @@
+week: 15
+period:
+  start: '2026-12-07'
+  end: '2026-12-13'
+deadline: 미정
+members:
+- folder: YeoroJeong
+  name: 정현수
+  github: yeoroJeong
+- folder: DaewonKim
+  name: 김대원
+  github: ''
+- folder: CryingDitto
+  name: 이지은
+  github: CryingDitto
+- folder: JeonghyeonIm
+  name: 임정현
+  github: JeonghyeonIm
+- folder: ChoiSooBin
+  name: 최수빈
+  github: ''
+problems:
+- site: CodeTree
+  number: special-character
+  title: 특별한 문자
+  folder: CodeTree_special-character
+  difficulty: 미표기
+  category: 해시, 빈도 집계
+  url: https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-special-character
+- site: CodeTree
+  number: distance-from-origin
+  title: 원점으로부터의 거리
+  folder: CodeTree_distance-from-origin
+  difficulty: 미표기
+  category: 정렬
+  url: https://www.codetree.ai/missions/5/problems/distance-from-origin
+- site: CodeTree
+  number: indices-of-sorted-array
+  title: 정렬된 수 위치 알아내기
+  folder: CodeTree_indices-of-sorted-array
+  difficulty: 미표기
+  category: 정렬
+  url: https://www.codetree.ai/missions/5/problems/indices-of-sorted-array
+- site: CodeTree
+  number: group-same-word
+  title: 순서를 바꾸었을 때 같은 단어 그룹화하기
+  folder: CodeTree_group-same-word
+  difficulty: 미표기
+  category: 문자열, 해시
+  url: https://www.codetree.ai/trails/complete/curated-cards/challenge-group-same-word/description
+- site: CodeTree
+  number: do-not-overlap-the-meeting-room
+  title: 회의실 겹치지 않게 하기
+  folder: CodeTree_do-not-overlap-the-meeting-room
+  difficulty: 미표기
+  category: 정렬, 그리디
+  url: https://www.codetree.ai/trails/complete/curated-cards/test-do-not-overlap-the-meeting-room
+- site: CodeTree
+  number: m2-pairs-of-natural-numbers
+  title: 자연수 M/2개의 쌍
+  folder: CodeTree_m2-pairs-of-natural-numbers
+  difficulty: 미표기
+  category: 수의 짝짓기
+  url: https://www.codetree.ai/missions/8/problems/m2-pairs-of-natural-numbers
+submission:
+  extensions:
+  - '*'
+notes: |
+  2026 IT 빅테크 코딩테스트 특강 (8차수) · 5회차 과제에 제시된 코드트리 문제 6개를 아래 순서대로 모두 풉니다.
+  특별한 문자는 한 번만 등장한 문자 중 가장 먼저 나온 문자를 출력합니다. 없으면 `None`을 출력합니다. 예제는 `banana` → `b`, `hello` → `h`, `zz` → `None`입니다.
+  정렬된 수 위치 알아내기는 코드트리 자료에서 ‘정렬된 숫자 위치 알아내기’라는 제목도 사용합니다.
+  회의실 겹치지 않게 하기의 출력은 취소해야 하는 최소 회의 수입니다.
+  입출력 형식과 제약은 각 문제 링크를 확인하세요. 각 문제의 본인 폴더에 풀이를 제출하고, 주간 PR에 접근 방법과 리뷰받고 싶은 부분을 적어 주세요.
