@@ -31,7 +31,7 @@ int main() {
     int st_idx = 0;
     int ed_idx = N - 1;
     int before = 0;
-    while (true) {
+    while (st_idx <= ed_idx) {
         int f = num_list[st_idx];
         int ed = num_list[ed_idx];
         // 양 끝 값이 같다면 남은 쌍의 합은 모두 그 값의 두 배다.
